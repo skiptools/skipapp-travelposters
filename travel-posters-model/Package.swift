@@ -14,8 +14,8 @@ let package = Package(
         .library(name: "TravelPostersModel", type: .dynamic, targets: ["TravelPostersModel"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "0.10.7"),
-        .package(url: "https://source.skip.tools/skip-model.git", from: "0.0.0")
+        .package(url: "https://github.com/skiptools/skip.git", from: "0.10.7"),
+        .package(url: "https://github.com/skiptools/skip-model.git", from: "0.0.0")
     ],
     targets: [
         .target(name: "TravelPostersModel", dependencies: [.product(name: "SkipModel", package: "skip-model")], resources: [.process("Resources")], plugins: [.plugin(name: "skipstone", package: "skip")]),
